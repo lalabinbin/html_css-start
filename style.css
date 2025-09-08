@@ -242,9 +242,10 @@ button {
     gap: 30px;
     margin-bottom: 40.39px;
   }
-  .hero-content-right img {
-    min-width: 335px;
-    min-height: 196.61285400390625px;
+  .hero-content-right img,
+  .connect-image svg,
+  .security-right svg {
+    width: 100%;
   }
   .social-media {
     padding: 22px 0px 60px 0px;
